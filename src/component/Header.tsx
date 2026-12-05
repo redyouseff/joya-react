@@ -16,7 +16,7 @@ const navigationLinks = [
     ],
   },
   { name: "Services", href: "/Services" },
-  { name: "NEWS & BLOG", href: "/news-blog" },
+  // { name: "NEWS & BLOG", href: "/news-blog" },
   { name: "About Us", href: "/About" },
   { name: "Contact Us", href: "/Contact" },
 ];
